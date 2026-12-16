@@ -9,4 +9,3 @@ During the week of November 9-13, Raul Maldonado, PhD, from the IRyA at UNAM, le
 - Rebound
 - Reboundx
 - Jupyter
-- Marimo (soon)
